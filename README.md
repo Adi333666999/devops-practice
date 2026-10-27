@@ -1,4 +1,3 @@
-cat > README.md << "EOF"
 
 Shell scripts built as per my DevOps learning journey.
 
